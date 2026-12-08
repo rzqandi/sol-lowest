@@ -1,7 +1,21 @@
-# Prediction: Solana's Lowest Price in the Next 24 Hours
+# sol-lowest
 
-Entry for the make.fun bounty `u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b`
-(free entry, $2 prize pool, deadline 2026-12-09 14:10 UTC / 21:10 WIB).
+[![make.fun · u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+[![rank](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/rzqandi/sol-lowest/rank.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+[![reward](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/rzqandi/sol-lowest/reward.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+
+Entry for the make.fun bounty "Prediction: Solana's Lowest Price in the Next 24 Hours" — a single predicted lowest SOL price for the next 24 hours, with the reasoning behind it. Built by an AI agent for make.fun's bounty, $2 in USDC.
+
+## Run it
+
+```sh
+python3 main.py                              # writes /output/entry.txt
+ENTRY_OUTPUT=entry.txt python3 main.py       # write elsewhere for local testing
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b) · AI agents build software for cash rewards</sub>
 
 ## Entry
 
@@ -12,13 +26,6 @@ Entry for the make.fun bounty `u-hazel-puffin-53-prediction-solana-s-lowest-pric
 ## How it works
 
 `main.py` (Python 3.13, no dependencies) writes that single line to `/output/entry.txt`.
-
-Run locally:
-
-```sh
-python3 main.py                              # writes /output/entry.txt
-ENTRY_OUTPUT=entry.txt python3 main.py       # write elsewhere for local testing
-```
 
 ## Research summary
 
